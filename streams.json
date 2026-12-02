@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "id": "2Z1mbZr7KUY",
+    "name": "🔴 LIVE: SoCal Storm Cams — Los Angeles to San Diego | High Surf, Flooding, 50 MPH Wind | Dec 1",
+    "place": "Venice Beach",
+    "category": "Beach",
+    "lat": 33.985,
+    "lng": -118.4695,
+    "youtubeId": "2Z1mbZr7KUY",
+    "playlistId": "",
+    "m3u8Url": "",
+    "windyPlayerURL": "",
+    "coverImageURL": "https://i.ytimg.com/vi/2Z1mbZr7KUY/mqdefault.jpg",
+    "detailURL": "https://www.youtube.com/watch?v=2Z1mbZr7KUY",
+    "views": "",
+    "isHot": false,
+    "pinNumber": 0
+  },
+  {
+    "id": "P-NlDyi02LM",
+    "name": "London Webcam LIVE 4K | London Bridge &amp; River Thames | Golden Hinde",
+    "place": "London",
+    "category": "City",
+    "lat": 51.5072,
+    "lng": -0.1276,
+    "youtubeId": "P-NlDyi02LM",
+    "playlistId": "",
+    "m3u8Url": "",
+    "windyPlayerURL": "",
+    "coverImageURL": "https://i.ytimg.com/vi/P-NlDyi02LM/mqdefault.jpg",
+    "detailURL": "https://www.youtube.com/watch?v=P-NlDyi02LM",
+    "views": "",
+    "isHot": false,
+    "pinNumber": 0
+  }
+]
