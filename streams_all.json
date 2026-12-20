@@ -2381,7 +2381,7 @@
   },
   {
     "id": "G1XL6DbczYk",
-    "name": "4k 東京ライブカメラ  @tokyo  live camera  ドコモタワー #国立競技場・新宿御苑・新宿・渋谷 ＠国立競技場 ＠東京ライブカメラ #tokyo#東京ライブカメラ",
+    "name": "4k 東京ライブカメラ  @tokyo  live camera  ドコモタワー #国立競技場・新宿御苑・新宿・渋谷 ＠国立競技場 ＠東京ライブカメラ #tokyo#東京ライブカメラ#雪",
     "place": "Shibuya Crossing",
     "category": "City",
     "lat": 35.6595,
@@ -15550,6 +15550,23 @@
     "windyPlayerURL": "",
     "coverImageURL": "https://i.ytimg.com/vi/GLQhbRGv5qU/mqdefault_live.jpg",
     "detailURL": "https://www.youtube.com/watch?v=GLQhbRGv5qU",
+    "views": "",
+    "isHot": false,
+    "pinNumber": 0
+  },
+  {
+    "id": "TMH3ch5Zs4M",
+    "name": "Miami Live Cam | Sunny Isles Beach | Florida",
+    "place": "Miami Beach",
+    "category": "Beach",
+    "lat": 25.7907,
+    "lng": -80.13,
+    "youtubeId": "TMH3ch5Zs4M",
+    "playlistId": "",
+    "m3u8Url": "",
+    "windyPlayerURL": "",
+    "coverImageURL": "https://i.ytimg.com/vi/TMH3ch5Zs4M/mqdefault.jpg",
+    "detailURL": "https://www.youtube.com/watch?v=TMH3ch5Zs4M",
     "views": "",
     "isHot": false,
     "pinNumber": 0

@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "TMH3ch5Zs4M",
+    "name": "Miami Live Cam | Sunny Isles Beach | Florida",
+    "place": "Miami Beach",
+    "category": "Beach",
+    "lat": 25.7907,
+    "lng": -80.13,
+    "youtubeId": "TMH3ch5Zs4M",
+    "playlistId": "",
+    "m3u8Url": "",
+    "windyPlayerURL": "",
+    "coverImageURL": "https://i.ytimg.com/vi/TMH3ch5Zs4M/mqdefault.jpg",
+    "detailURL": "https://www.youtube.com/watch?v=TMH3ch5Zs4M",
+    "views": "",
+    "isHot": false,
+    "pinNumber": 0
+  }
+]
