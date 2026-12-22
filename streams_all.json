@@ -15655,5 +15655,39 @@
     "views": "",
     "isHot": false,
     "pinNumber": 0
+  },
+  {
+    "id": "zstHihqdkJI",
+    "name": "🔴 LIVE Los Angeles, USA | Downtown, Rural Grapevine &amp; Produce Market Cam 24/7",
+    "place": "Los Angeles",
+    "category": "City",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "youtubeId": "zstHihqdkJI",
+    "playlistId": "",
+    "m3u8Url": "",
+    "windyPlayerURL": "",
+    "coverImageURL": "https://i.ytimg.com/vi/zstHihqdkJI/mqdefault.jpg",
+    "detailURL": "https://www.youtube.com/watch?v=zstHihqdkJI",
+    "views": "",
+    "isHot": false,
+    "pinNumber": 0
+  },
+  {
+    "id": "ZrcscmsH9Io",
+    "name": "London City Airport Live Webcam | Royal Docks, London",
+    "place": "London",
+    "category": "City",
+    "lat": 51.5072,
+    "lng": -0.1276,
+    "youtubeId": "ZrcscmsH9Io",
+    "playlistId": "",
+    "m3u8Url": "",
+    "windyPlayerURL": "",
+    "coverImageURL": "https://i.ytimg.com/vi/ZrcscmsH9Io/mqdefault.jpg",
+    "detailURL": "https://www.youtube.com/watch?v=ZrcscmsH9Io",
+    "views": "",
+    "isHot": false,
+    "pinNumber": 0
   }
 ]
