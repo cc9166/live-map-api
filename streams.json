@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "id": "-R7pw-KKg1Y",
+    "name": "Roma Five Suites - Piazza Venezia - Live Webcam from Rome",
+    "place": "Rome",
+    "category": "City",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "youtubeId": "-R7pw-KKg1Y",
+    "playlistId": "",
+    "m3u8Url": "",
+    "windyPlayerURL": "",
+    "coverImageURL": "https://i.ytimg.com/vi/-R7pw-KKg1Y/mqdefault.jpg",
+    "detailURL": "https://www.youtube.com/watch?v=-R7pw-KKg1Y",
+    "views": "",
+    "isHot": false,
+    "pinNumber": 0
+  },
+  {
+    "id": "cSLkU9iKnaE",
+    "name": "【12月のJAZZ】クリスマスイブｍｐ東京湾の夜景でリラックス｜癒しのライブ配｜ Tokyo Live Camera Mt.Fuji &amp; Rainbow Bridge",
+    "place": "Shibuya Crossing",
+    "category": "City",
+    "lat": 35.6595,
+    "lng": 139.7005,
+    "youtubeId": "cSLkU9iKnaE",
+    "playlistId": "",
+    "m3u8Url": "",
+    "windyPlayerURL": "",
+    "coverImageURL": "https://i.ytimg.com/vi/cSLkU9iKnaE/mqdefault.jpg",
+    "detailURL": "https://www.youtube.com/watch?v=cSLkU9iKnaE",
+    "views": "",
+    "isHot": false,
+    "pinNumber": 0
+  },
+  {
+    "id": "0M6Uka2GANU",
+    "name": "🔴 4K LIVE Seoul · Hangang Railway Bridge Railcam 24/7 (KTX·ITX·Line 1) | 한강철교 기차 | 韓国鉄道 漢江鉄橋",
+    "place": "Seoul",
+    "category": "City",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "youtubeId": "0M6Uka2GANU",
+    "playlistId": "",
+    "m3u8Url": "",
+    "windyPlayerURL": "",
+    "coverImageURL": "https://i.ytimg.com/vi/0M6Uka2GANU/mqdefault.jpg",
+    "detailURL": "https://www.youtube.com/watch?v=0M6Uka2GANU",
+    "views": "",
+    "isHot": false,
+    "pinNumber": 0
+  }
+]
