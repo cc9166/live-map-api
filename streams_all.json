@@ -477,7 +477,7 @@
   },
   {
     "id": "cSLkU9iKnaE",
-    "name": "【12月のJAZZ】富士山が見える日の東京湾｜集中用ライブ配信｜癒しのライブ配信｜ Tokyo Live Camera Mt.Fuji &amp; Rainbow Bridge",
+    "name": "【12月のJAZZ】東京湾の夜景でリラックス｜癒しのライブ配信｜癒しのライブ配信｜ Tokyo Live Camera Mt.Fuji &amp; Rainbow Bridge",
     "place": "Shibuya Crossing",
     "category": "City",
     "lat": 35.6595,
@@ -1055,7 +1055,7 @@
   },
   {
     "id": "zL29mx8iI7s",
-    "name": "Vatican LIVE: Pope Leo XIV Presides Over Holy Mass at St. Peter&#39;s Basilica | Christmas 2026 | N18G",
+    "name": "Vatican LIVE: Pope Leo XIV Presides Over New Year Mass at St. Peter&#39;s Basilica | New Year 2026 |N18G",
     "place": "Rome",
     "category": "City",
     "lat": 41.9028,
@@ -16264,6 +16264,23 @@
     "windyPlayerURL": "",
     "coverImageURL": "https://i.ytimg.com/vi/GLQhbRGv5qU/mqdefault_live.jpg",
     "detailURL": "https://www.youtube.com/watch?v=GLQhbRGv5qU",
+    "views": "",
+    "isHot": false,
+    "pinNumber": 0
+  },
+  {
+    "id": "45pfyY7T-NA",
+    "name": "🔴 LIVE Tokyo Shibuya Street 24/7 | 渋谷 井の頭通り・HANDS前（旧東急ハンズ）Live Cam &amp; Chill BGM [1440p]",
+    "place": "Shibuya Crossing",
+    "category": "City",
+    "lat": 35.6595,
+    "lng": 139.7005,
+    "youtubeId": "45pfyY7T-NA",
+    "playlistId": "",
+    "m3u8Url": "",
+    "windyPlayerURL": "",
+    "coverImageURL": "https://i.ytimg.com/vi/45pfyY7T-NA/mqdefault.jpg",
+    "detailURL": "https://www.youtube.com/watch?v=45pfyY7T-NA",
     "views": "",
     "isHot": false,
     "pinNumber": 0
