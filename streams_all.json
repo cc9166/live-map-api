@@ -545,7 +545,7 @@
   },
   {
     "id": "cSLkU9iKnaE",
-    "name": "Tokyo Bay Healing Live｜明るい東京を眺めるひととき｜癒しのライブ配信｜ Tokyo Live Camera Mt.Fuji &amp; Rainbow Bridge",
+    "name": "Tokyo Bay Healing Live｜東京湾の夜景でリラックス｜癒しのライブ配信｜癒しのライブ配信｜ Tokyo Live Camera Mt.Fuji &amp; Rainbow Bridge",
     "place": "Shibuya Crossing",
     "category": "City",
     "lat": 35.6595,
@@ -630,7 +630,7 @@
   },
   {
     "id": "oE97FsCVgGk",
-    "name": "지금 눈와요! 🔴 4K 실시간 | 경치보고 들어왔는데 음악듣고 못나가는 한강라이브 Relaxing Jazz &amp; Lo-Fi 🎹 Seoul 4K Live #노들섬 #한강철교 #RM숲",
+    "name": "2027 카운트다운 | 🔴 4K 실시간 | 경치보고 들어왔는데 음악듣고 못나가는 한강라이브 Relaxing Jazz &amp; Lo-Fi 🎹 Seoul 4K Live #노들섬 #한강철교",
     "place": "Seoul",
     "category": "City",
     "lat": 37.5665,
@@ -16332,6 +16332,23 @@
     "windyPlayerURL": "",
     "coverImageURL": "https://i.ytimg.com/vi/GLQhbRGv5qU/mqdefault_live.jpg",
     "detailURL": "https://www.youtube.com/watch?v=GLQhbRGv5qU",
+    "views": "",
+    "isHot": false,
+    "pinNumber": 0
+  },
+  {
+    "id": "MsGH7U9B6KY",
+    "name": "Paris Christmas Night Walk Magical Christmas Christmas market on the Champs-Élysées decorations 2026",
+    "place": "Paris",
+    "category": "City",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "youtubeId": "MsGH7U9B6KY",
+    "playlistId": "",
+    "m3u8Url": "",
+    "windyPlayerURL": "",
+    "coverImageURL": "https://i.ytimg.com/vi/MsGH7U9B6KY/mqdefault.jpg",
+    "detailURL": "https://www.youtube.com/watch?v=MsGH7U9B6KY",
     "views": "",
     "isHot": false,
     "pinNumber": 0
